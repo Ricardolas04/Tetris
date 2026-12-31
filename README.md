@@ -1,7 +1,6 @@
 # Tetris Clone
 
-Clone do Tetris feito em Unity, para o projeto semestral de [nome da unidade curricular].
-Autor: [o teu nome]
+Clone do Tetris feito em Unity, para o projeto individualde Programação para Jogos
 
 ## O meu Tetris: a peça-bomba
 
