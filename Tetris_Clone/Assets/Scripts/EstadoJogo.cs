@@ -1,1 +1,0 @@
-public enum EstadoJogo { Menu, AJogar, Pausa, Terminado }
