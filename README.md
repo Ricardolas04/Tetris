@@ -1,6 +1,6 @@
 # Tetris Clone
 
-Clone do Tetris feito em Unity, para o projeto individualde Programação para Jogos
+Clone do Tetris feito em Unity, para o projeto individual de Programação para Jogos
 
 ## O meu Tetris: a peça-bomba
 
